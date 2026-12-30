@@ -16,9 +16,9 @@ Each of these case studies starts with a quick architecture overview and links t
 
 | Project | What I built | What you can inspect |
 |---|---|---|
-| **[The Pickleball Social](https://zubairmuwwakil.com/projects/pickleops/)** | Shipped web + iOS workflows for clubs and players | [Offline conflict handling](https://github.com/zubairmuwwakil/pickleball-session-manager/blob/main/apps/mobile/src/core/offline/offline.conflict-resolver.ts) · [Retry tests](https://github.com/zubairmuwwakil/pickleball-session-manager/blob/main/apps/mobile/src/core/offline/offline.idempotency.test.ts) |
+| **[The Pickleball Social](https://zubairmuwwakil.com/projects/pickleops/)** | Shipped web + iOS workflows for clubs and players | [Offline conflict handling](https://zubairmuwwakil.com/projects/pickleops/) · [Retry tests](https://zubairmuwwakil.com/projects/pickleops/) |
 | **[MarketLens](https://zubairmuwwakil.com/projects/marketlens/)** | Java market-data ingestion and freshness-aware APIs | [Ingestion service](https://github.com/zubairmuwwakil/marketdata/blob/main/src/main/java/com/zubairmuwwakil/marketdata/service/ingestion/IngestionService.java) · [Quote tests](https://github.com/zubairmuwwakil/marketdata/blob/main/src/test/java/com/zubairmuwwakil/marketdata/guardrails/PriceHonestyTest.java) |
-| **[Inunity](https://zubairmuwwakil.com/projects/inunity/)** | Financial capture, ledger, and cross-source purchase reconciliation | [Wallet tests](https://github.com/zubairmuwwakil/MoneyTalks/blob/main/src/lib/domain/wallet/capturePayload.test.ts) · [Matching tests](https://github.com/zubairmuwwakil/MoneyTalks/blob/main/src/lib/domain/spine/purchaseMerge.test.ts) |
+| **[Inunity](https://zubairmuwwakil.com/projects/inunity/)** | Financial capture, ledger, and cross-source purchase reconciliation | [Wallet tests](https://zubairmuwwakil.com/projects/inunity/) · [Matching tests](https://zubairmuwwakil.com/projects/inunity/) |
 
 Also: [Looply](https://zubairmuwwakil.com/projects/looply/) for commerce and email workflows, and [MindSky](https://zubairmuwwakil.com/projects/mindsky/) for interactive graph UI work.
 
