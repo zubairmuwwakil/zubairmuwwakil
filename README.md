@@ -2,13 +2,13 @@
 
 I'm a computer science student at Ontario Tech, finishing a degree a car accident interrupted. I kept building the whole way through.
 
-The clearest example started with pickleball. I was coaching at a school in Courtice, watching coaches write out schedules by hand instead of coaching, and I figured I could fix it. That turned into The Pickleball Social, now on the App Store across 29 releases with 1,000+ players using it.
+The clearest example started with pickleball. I was coaching at a school in Courtice, watching coaches write out schedules by hand instead of coaching, and I figured I could fix it. That turned into The Pickleball Social, now on the App Store with 32 updates since May 2026 and about 850 accounts.
 
 I like problems where the software has to hold up for real people who never see the code.
 
 🔭 **Currently.** Software Engineer (contract) at G2i, building Django backend services: REST APIs, background jobs, and PostgreSQL/SQL Server schema and query work, shipped through Dockerized CI.
 
-🚀 **Shipped.** [The Pickleball Social](https://apps.apple.com/us/app/the-pickleball-social/id6759585852) on the iOS App Store, maintained through 29 releases since March 2026, behind 17,000+ automated tests and seven CI workflows. Offline-first sync with version conflict resolution, Glicko-2 ratings, DUPR single sign-on, and Bluetooth proximity discovery.
+🚀 **Shipped.** [The Pickleball Social](https://apps.apple.com/us/app/the-pickleball-social/id6759585852) on the iOS App Store, maintained through 32 App Store updates since May 2026, behind 17,000+ automated tests and seven CI workflows. Offline-first sync with version conflict resolution, player ratings, DUPR single sign-on, and Bluetooth proximity discovery.
 
 ### Start here: three projects with real code and tests
 
